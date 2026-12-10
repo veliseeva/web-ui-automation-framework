@@ -1,4 +1,4 @@
-# Проект по UI автоматизации тестирования сайта [NASA](https://images.nasa.gov)
+# [NASA](https://images.nasa.gov) E2E Automation Framework 
 ![This is an image](design/images/nasa_main.jpg)
 ----
 ### Проект реализован с использованием:
